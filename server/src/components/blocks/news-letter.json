@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blocks_news_letters",
+  "info": {
+    "displayName": "NewsLetter"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "placeholder": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "formId": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
